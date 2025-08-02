@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.card {
+    max-width: 900px;
+    margin: auto;
+}
+button {
+    font-size: 18px;
+    font-weight: bold;
+}
